@@ -132,6 +132,18 @@ public class Security {
                 .build();
     }
 
+    public void setOriginalQuote(Quote originalQuote) {
+        this.originalQuote = originalQuote;
+    }
+
+    public void setQuote(Quote quote) {
+        this.quote = quote;
+    }
+
+    public void setPositions(PositionsList positions) {
+        this.positions = positions;
+    }
+
     public void buyAtMarket(int barNum, int numberOfLots, String signalName) {
         Position position = Position.builder()
                 .initialBar(barNum)

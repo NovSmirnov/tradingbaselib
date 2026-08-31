@@ -234,6 +234,10 @@ public class Context {
         this.finishBar = finishBar;
     }
 
+    public void setCommission(double commission) {
+        this.commission = commission;
+    }
+
     public void log(String message, LogCases logCases) {
         logCollector = logCollector + "[" + DateTimeUtils.getFormattedDateTime(new GregorianCalendar()) + "] " +
                 logCases.getValue() + " " + message + "\n";
